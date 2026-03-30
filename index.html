@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TechVault — Discover premium electronic gadgets, from smartphones and laptops to smartwatches and wireless earbuds. Shop cutting-edge technology.">
+  <title>TechVault — Premium Electronic Gadgets & Gear</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+
+  <!-- Ambient Background Glows -->
+  <div class="ambient-glow ambient-glow--blue"></div>
+  <div class="ambient-glow ambient-glow--purple"></div>
+  <div class="ambient-glow ambient-glow--cyan"></div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <div class="logo-icon">⚡</div>
+        <span>TechVault</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#categories">Categories</a>
+        <a href="#products">Products</a>
+        <a href="#deals">Deals</a>
+        <a href="#features">Why Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#" class="nav-cta">Shop Now</a>
+      </div>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="images/hero_banner.png" alt="Electronic Gadgets Collection">
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="pulse"></span>
+          New Arrivals — Spring 2026
+        </div>
+        <h1>
+          The Future of<br>
+          <span class="gradient-text">Electronic Gadgets</span><br>
+          Starts Here
+        </h1>
+        <p>
+          Explore our curated collection of cutting-edge technology. From flagship smartphones to immersive audio gear — handpicked for the tech-obsessed.
+        </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">
+            Explore Collection →
+          </a>
+          <a href="#features" class="btn btn-outline">
+            Learn More
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="stat-number">2,400+</div>
+            <div class="stat-label">Products Available</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-number">150K+</div>
+            <div class="stat-label">Happy Customers</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-number">4.9★</div>
+            <div class="stat-label">Average Rating</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-product-card">
+          <img src="images/product_headphones.png" alt="Premium Headphones">
+          <div class="hero-floating-tag hero-floating-tag--top">
+            <div class="tag-title">Best Seller</div>
+            <div class="tag-value">🔥 Trending Now</div>
+          </div>
+          <div class="hero-floating-tag hero-floating-tag--bottom">
+            <div class="tag-title">Starting From</div>
+            <div class="tag-value">$299.99</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CATEGORIES SECTION ========== -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">📂 Browse Categories</div>
+        <h2 class="section-title">Shop by Category</h2>
+        <p class="section-subtitle">Discover the perfect gadget across our wide range of curated tech categories.</p>
+      </div>
+      <div class="categories-grid">
+        <div class="category-card reveal">
+          <div class="category-icon">📱</div>
+          <h3>Smartphones</h3>
+          <p>Flagship & budget phones</p>
+          <span class="category-count">320+ items</span>
+        </div>
+        <div class="category-card reveal">
+          <div class="category-icon">💻</div>
+          <h3>Laptops</h3>
+          <p>Ultrabooks & gaming rigs</p>
+          <span class="category-count">245+ items</span>
+        </div>
+        <div class="category-card reveal">
+          <div class="category-icon">🎧</div>
+          <h3>Audio</h3>
+          <p>Headphones & speakers</p>
+          <span class="category-count">480+ items</span>
+        </div>
+        <div class="category-card reveal">
+          <div class="category-icon">⌚</div>
+          <h3>Wearables</h3>
+          <p>Smartwatches & fitness</p>
+          <span class="category-count">190+ items</span>
+        </div>
+        <div class="category-card reveal">
+          <div class="category-icon">🎮</div>
+          <h3>Gaming</h3>
+          <p>Consoles & accessories</p>
+          <span class="category-count">360+ items</span>
+        </div>
+        <div class="category-card reveal">
+          <div class="category-icon">📷</div>
+          <h3>Cameras</h3>
+          <p>DSLRs & action cams</p>
+          <span class="category-count">175+ items</span>
+        </div>
+        <div class="category-card reveal">
+          <div class="category-icon">🏠</div>
+          <h3>Smart Home</h3>
+          <p>IoT devices & hubs</p>
+          <span class="category-count">290+ items</span>
+        </div>
+        <div class="category-card reveal">
+          <div class="category-icon">🔌</div>
+          <h3>Accessories</h3>
+          <p>Cables, chargers & more</p>
+          <span class="category-count">530+ items</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED PRODUCTS ========== -->
+  <section class="featured" id="products">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">🔥 Featured Products</div>
+        <h2 class="section-title">Trending This Week</h2>
+        <p class="section-subtitle">Our most popular gadgets loved by tech enthusiasts worldwide.</p>
+      </div>
+      <div class="products-grid">
+
+        <!-- Product 1 -->
+        <div class="product-card reveal" id="product-headphones">
+          <div class="product-image">
+            <span class="product-badge product-badge--hot">🔥 Hot</span>
+            <span class="product-wishlist">♡</span>
+            <img src="images/product_headphones.png" alt="AuraSound Pro X Headphones">
+          </div>
+          <div class="product-info">
+            <div class="product-category">Audio</div>
+            <h3 class="product-name">AuraSound Pro X</h3>
+            <p class="product-description">Premium noise-cancelling wireless headphones with 40hr battery life and spatial audio.</p>
+            <div class="product-rating">
+              <span class="product-stars">★★★★★</span>
+              <span class="product-rating-count">(2,847)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                $349 <span class="original">$449</span>
+              </div>
+              <button class="product-add-btn" aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card reveal" id="product-smartwatch">
+          <div class="product-image">
+            <span class="product-badge product-badge--new">✨ New</span>
+            <span class="product-wishlist">♡</span>
+            <img src="images/product_smartwatch.png" alt="Zenith Ultra Watch">
+          </div>
+          <div class="product-info">
+            <div class="product-category">Wearables</div>
+            <h3 class="product-name">Zenith Ultra Watch</h3>
+            <p class="product-description">Advanced health monitoring, AMOLED display, 14-day battery with titanium build.</p>
+            <div class="product-rating">
+              <span class="product-stars">★★★★★</span>
+              <span class="product-rating-count">(1,523)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                $499
+              </div>
+              <button class="product-add-btn" aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card reveal" id="product-earbuds">
+          <div class="product-image">
+            <span class="product-badge product-badge--sale">💎 Sale</span>
+            <span class="product-wishlist">♡</span>
+            <img src="images/product_earbuds.png" alt="NovaBuds Elite">
+          </div>
+          <div class="product-info">
+            <div class="product-category">Audio</div>
+            <h3 class="product-name">NovaBuds Elite</h3>
+            <p class="product-description">True wireless earbuds with adaptive ANC, crystal-clear calls, and 36hr total playtime.</p>
+            <div class="product-rating">
+              <span class="product-stars">★★★★☆</span>
+              <span class="product-rating-count">(3,210)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                $179 <span class="original">$249</span>
+              </div>
+              <button class="product-add-btn" aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card reveal" id="product-laptop">
+          <div class="product-image">
+            <span class="product-badge product-badge--new">✨ New</span>
+            <span class="product-wishlist">♡</span>
+            <img src="images/product_laptop.png" alt="AeroBook Pro 16">
+          </div>
+          <div class="product-info">
+            <div class="product-category">Laptops</div>
+            <h3 class="product-name">AeroBook Pro 16"</h3>
+            <p class="product-description">Ultra-thin performance laptop with M4 chip, 32GB RAM, and stunning 4K mini-LED display.</p>
+            <div class="product-rating">
+              <span class="product-stars">★★★★★</span>
+              <span class="product-rating-count">(987)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                $2,199
+              </div>
+              <button class="product-add-btn" aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card reveal" id="product-speaker">
+          <div class="product-image" style="background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);">
+            <span class="product-badge product-badge--hot">🔥 Hot</span>
+            <span class="product-wishlist">♡</span>
+            <div style="display:flex;align-items:center;justify-content:center;height:100%;font-size:5rem;opacity:0.9;">🔊</div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Audio</div>
+            <h3 class="product-name">BassDrop 360 Speaker</h3>
+            <p class="product-description">360° immersive sound, waterproof IP67, 24hr battery, and party-sync multi-speaker mode.</p>
+            <div class="product-rating">
+              <span class="product-stars">★★★★★</span>
+              <span class="product-rating-count">(4,102)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                $129 <span class="original">$179</span>
+              </div>
+              <button class="product-add-btn" aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card reveal" id="product-controller">
+          <div class="product-image" style="background: linear-gradient(135deg, #1a1a2e, #2d1b3d, #1e1233);">
+            <span class="product-badge product-badge--sale">💎 Sale</span>
+            <span class="product-wishlist">♡</span>
+            <div style="display:flex;align-items:center;justify-content:center;height:100%;font-size:5rem;opacity:0.9;">🎮</div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Gaming</div>
+            <h3 class="product-name">Phantom RGB Controller</h3>
+            <p class="product-description">Pro-grade wireless gaming controller with hall-effect triggers and customizable RGB.</p>
+            <div class="product-rating">
+              <span class="product-stars">★★★★☆</span>
+              <span class="product-rating-count">(1,876)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">
+                $69 <span class="original">$99</span>
+              </div>
+              <button class="product-add-btn" aria-label="Add to cart">+</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DEALS BANNER ========== -->
+  <section class="deals-banner" id="deals">
+    <div class="container">
+      <div class="deals-inner reveal">
+        <div class="deals-content">
+          <div class="deals-text">
+            <h2>⚡ Flash Sale: Up to <span class="gradient-text">60% Off</span></h2>
+            <p>Grab incredible deals on top-rated electronics. Limited time offer — don't miss out on next-gen gadgets at unbeatable prices.</p>
+            <a href="#products" class="btn btn-primary">Shop the Sale →</a>
+          </div>
+          <div class="countdown" id="countdown">
+            <div class="countdown-item">
+              <div class="countdown-value" id="cd-days">02</div>
+              <div class="countdown-label">Days</div>
+            </div>
+            <div class="countdown-item">
+              <div class="countdown-value" id="cd-hours">18</div>
+              <div class="countdown-label">Hours</div>
+            </div>
+            <div class="countdown-item">
+              <div class="countdown-value" id="cd-mins">45</div>
+              <div class="countdown-label">Mins</div>
+            </div>
+            <div class="countdown-item">
+              <div class="countdown-value" id="cd-secs">30</div>
+              <div class="countdown-label">Secs</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES SECTION ========== -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">✨ Why TechVault</div>
+        <h2 class="section-title">Why Customers Love Us</h2>
+        <p class="section-subtitle">We go above and beyond to deliver the best tech shopping experience.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">🚀</div>
+          <h3>Lightning Fast Shipping</h3>
+          <p>Free express delivery on all orders over $50. Most items arrive within 24-48 hours, right to your doorstep.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🛡️</div>
+          <h3>2-Year Warranty</h3>
+          <p>Every product comes with our extended 2-year warranty. Full coverage, no questions asked — your peace of mind matters.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🔄</div>
+          <h3>30-Day Easy Returns</h3>
+          <p>Changed your mind? No worries. Return any product within 30 days for a full refund. Completely hassle-free.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">💬</div>
+          <h3>24/7 Expert Support</h3>
+          <p>Our tech-savvy support team is available around the clock. Get real help from real people who love gadgets.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🔒</div>
+          <h3>Secure Checkout</h3>
+          <p>Your payment data is encrypted with bank-level SSL security. Shop with confidence every single time.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">💎</div>
+          <h3>Best Price Guarantee</h3>
+          <p>Found it cheaper elsewhere? We'll match it and give you an extra 5% off. Guaranteed best deals, always.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials" id="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">💬 Customer Reviews</div>
+        <h2 class="section-title">What Our Customers Say</h2>
+        <p class="section-subtitle">Trusted by over 150,000 tech enthusiasts worldwide.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The AuraSound Pro X headphones are absolutely incredible. The noise cancellation is best-in-class and the sound quality blew me away. TechVault delivered in just one day!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AK</div>
+            <div>
+              <div class="testimonial-name">Alex Kim</div>
+              <div class="testimonial-role">Music Producer</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"I've been buying electronics from TechVault for 3 years now. Their prices are unbeatable and the warranty support is genuinely excellent. Highly recommend!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SR</div>
+            <div>
+              <div class="testimonial-name">Sarah Rodriguez</div>
+              <div class="testimonial-role">Software Engineer</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The Zenith Ultra Watch changed how I track my fitness. The build quality is premium and the battery lasts forever. Best tech purchase I've made this year."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MJ</div>
+            <div>
+              <div class="testimonial-name">Marcus Johnson</div>
+              <div class="testimonial-role">Fitness Coach</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEWSLETTER ========== -->
+  <section class="newsletter" id="newsletter">
+    <div class="container">
+      <div class="newsletter-inner reveal">
+        <h2>Stay Ahead with <span class="gradient-text">TechVault</span></h2>
+        <p>Subscribe for exclusive deals, new product drops, and insider tech news. No spam — ever.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email address" required aria-label="Email address">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <div class="logo-icon">⚡</div>
+            <span>TechVault</span>
+          </a>
+          <p>Your one-stop destination for premium electronic gadgets. Curated tech, delivered fast, backed by experts.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="YouTube">▶</a>
+            <a href="#" aria-label="Discord">💬</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#">Smartphones</a></li>
+            <li><a href="#">Laptops</a></li>
+            <li><a href="#">Audio</a></li>
+            <li><a href="#">Wearables</a></li>
+            <li><a href="#">Gaming</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns & Refunds</a></li>
+            <li><a href="#">Warranty</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Affiliate Program</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 TechVault. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- ========== JAVASCRIPT ========== -->
+  <script>
+    // --- Navbar scroll effect ---
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // --- Mobile menu toggle ---
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+    mobileToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('active'));
+    });
+
+    // --- Scroll reveal animations ---
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry, index) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.classList.add('visible');
+          }, index * 80);
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // --- Countdown timer ---
+    function startCountdown() {
+      const endDate = new Date();
+      endDate.setDate(endDate.getDate() + 2);
+      endDate.setHours(endDate.getHours() + 18);
+
+      function update() {
+        const now = new Date();
+        const diff = endDate - now;
+        if (diff <= 0) return;
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+        const secs = Math.floor((diff / 1000) % 60);
+
+        document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+        document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+        document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+        document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+      }
+      update();
+      setInterval(update, 1000);
+    }
+    startCountdown();
+
+    // --- Back to top ---
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      backToTop.classList.toggle('visible', window.scrollY > 600);
+    });
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // --- Newsletter form ---
+    document.getElementById('newsletterForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = e.target.querySelector('input');
+      const btn = e.target.querySelector('button');
+      btn.textContent = '✓ Subscribed!';
+      btn.style.background = 'linear-gradient(135deg, #06d6a0, #00b894)';
+      input.value = '';
+      setTimeout(() => {
+        btn.textContent = 'Subscribe';
+        btn.style.background = '';
+      }, 3000);
+    });
+
+    // --- Wishlist toggle ---
+    document.querySelectorAll('.product-wishlist').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (btn.textContent === '♡') {
+          btn.textContent = '♥';
+          btn.style.color = '#f472b6';
+        } else {
+          btn.textContent = '♡';
+          btn.style.color = '';
+        }
+      });
+    });
+
+    // --- Add to cart animation ---
+    document.querySelectorAll('.product-add-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.textContent = '✓';
+        btn.style.background = 'linear-gradient(135deg, #06d6a0, #00b894)';
+        setTimeout(() => {
+          btn.textContent = '+';
+          btn.style.background = '';
+        }, 1500);
+      });
+    });
+  </script>
+</body>
+</html>
